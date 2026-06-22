@@ -1,0 +1,16 @@
+{
+  "bankroll_divines": 10,
+  "league": "Runes of Aldur",
+
+  "risk": {
+    "max_craft_fraction": 0.25,
+    "min_expected_roi": 1.5
+  },
+
+  "_docs": {
+    "bankroll_divines": "Your current liquid crafting budget, priced in Divine Orbs. Edit this by hand as your stash changes.",
+    "league": "Trade league to operate in. Must match an id from the trade2 /data/leagues endpoint (e.g. 'Runes of Aldur', 'Standard').",
+    "risk.max_craft_fraction": "Never suggest a single craft that risks more than this fraction of bankroll (0.25 = 2.5 div of a 10 div bankroll).",
+    "risk.min_expected_roi": "Only surface crafts/flips whose expected return is at least this multiple of cost (1.5 = +50% EV after fees)."
+  }
+}
